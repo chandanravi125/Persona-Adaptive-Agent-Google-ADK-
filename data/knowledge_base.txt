@@ -1,0 +1,4 @@
+login issue: Try resetting your password using the 'Forgot Password' option.
+payment failed: Please check your card details or try another method.
+api error: Ensure your API key is valid and the endpoint is correct.
+subscription: You can manage your subscription in account settings.
